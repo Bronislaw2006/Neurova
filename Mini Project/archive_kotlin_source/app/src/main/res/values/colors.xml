@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="neurova_navy">#0F2648</color>
+    <color name="neurova_navy_dark">#0A1C36</color>
+    <color name="neurova_teal">#2C7A7B</color>
+    <color name="neurova_sage">#5B8E7D</color>
+    <color name="neurova_cream">#FAF8F5</color>
+    <color name="neurova_card_bg">#FFFFFF</color>
+    <color name="neurova_peach">#FCEEE6</color>
+    <color name="neurova_lavender">#EDE9FE</color>
+    <color name="neurova_sky">#E0F2FE</color>
+    <color name="neurova_text_primary">#102A43</color>
+    <color name="neurova_text_secondary">#627D98</color>
+</resources>

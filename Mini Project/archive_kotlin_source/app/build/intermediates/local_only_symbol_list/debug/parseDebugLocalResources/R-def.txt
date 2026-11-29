@@ -1,0 +1,23 @@
+R_DEF: Internal format may change without notice
+local
+color neurova_card_bg
+color neurova_cream
+color neurova_lavender
+color neurova_navy
+color neurova_navy_dark
+color neurova_peach
+color neurova_sage
+color neurova_sky
+color neurova_teal
+color neurova_text_primary
+color neurova_text_secondary
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string description
+string tagline
+style Theme.Neurova
+xml backup_rules
+xml data_extraction_rules

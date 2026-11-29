@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="neurova_card_bg">#FFFFFF</color>
+    <color name="neurova_cream">#FAF8F5</color>
+    <color name="neurova_lavender">#EDE9FE</color>
+    <color name="neurova_navy">#0F2648</color>
+    <color name="neurova_navy_dark">#0A1C36</color>
+    <color name="neurova_peach">#FCEEE6</color>
+    <color name="neurova_sage">#5B8E7D</color>
+    <color name="neurova_sky">#E0F2FE</color>
+    <color name="neurova_teal">#2C7A7B</color>
+    <color name="neurova_text_primary">#102A43</color>
+    <color name="neurova_text_secondary">#627D98</color>
+    <string name="app_name">NEUROVA</string>
+    <string name="description">AI-Powered Mental Wellbeing Screening and Psychological Support Platform</string>
+    <string name="tagline">Your mind matters.</string>
+    <style name="Theme.Neurova" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#FAF8F5</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#FAF8F5</item>
+        <item name="android:windowBackground">#FAF8F5</item>
+    </style>
+</resources>

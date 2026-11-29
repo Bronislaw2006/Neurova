@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized botanical leaves matching NEUROVA branding -->
+    <path
+        android:fillColor="#38A3A5"
+        android:pathData="M54,28 C54,28 66,38 66,54 C66,66 58,72 54,76 C50,72 42,66 42,54 C42,38 54,28 54,28 Z" />
+    <path
+        android:fillColor="#57CC99"
+        android:pathData="M54,40 C54,40 40,46 36,60 C32,68 36,76 42,76 C46,72 50,62 54,40 Z" />
+    <path
+        android:fillColor="#80ED99"
+        android:pathData="M54,40 C54,40 68,46 72,60 C76,68 72,76 66,76 C62,72 58,62 54,40 Z" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M54,44 L54,82" />
+</vector>
